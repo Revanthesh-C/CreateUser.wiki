@@ -24,4 +24,22 @@
     );>    
 <CREATE TABLE IF NOT EXISTS preferences (  
     job_type TEXT check(job_type IN ('intern', 'full_time', 'part_time')),  
-    location 
+    location TEXT NOT NULL ));>  
+
+
+## API related information
+Creating a project in node.js using "**typescript**" with clear separation of the code interacting with the database and the code which is exposed as the REST endpoints.
+Create the following APIs
+
+CREATE a record in the datasets table using the API. The API should take a JSON body as input.
+**POST /v1/personal_info**  
+CREATE a record in the datasets table using the API. The API should take a JSON body as input.  
+**POST /v1/educational_info**    
+CREATE a record in the datasets table using the API. The API should take a JSON body as input.
+**POST /v1/preferences**   
+Responses should be sent with proper status codes.    
+Following standard directory structure practices for the node.js.  
+Using express router for node.js.  
+
+## Uploading a file into PSQL DB  
+The Certificate field of the educational_qualification has to be a file which is to be uploaded in formats like .jpg,.jpeg,.pdf or .png. This file should be stored on the MinIO platform and the path of the file in MinIO has to be passed as an URL to the 'certificate' field of the 'educational_qualification'  
