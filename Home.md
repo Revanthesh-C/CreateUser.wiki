@@ -8,8 +8,7 @@
 <CREATE TABLE IF NOT EXISTS personal_info (
     name varchar(20) NOT NULL,  
     mobile TEXT NOT NULL,  
-    address TEXT NOT NULL,  
-    name TEXT NOT NULL,   
+    address TEXT NOT NULL,     
     id_type TEXT CHECK(id IN ('AADHAAR','PAN','VOTER_ID','DL')) NOT NULL,  
     id_number text PRIMARY KEY,  
     DOB date NOT NULL,  
@@ -29,14 +28,10 @@
 
 ## API related information
 Creating a project in node.js using "**typescript**" with clear separation of the code interacting with the database and the code which is exposed as the REST endpoints.
-Create the following APIs
+Create the following API
 
 CREATE a record in the personal_info table using the API. The API should take a JSON body as input.
-**POST /v1/personal_info**  
-CREATE a record in the educational_info table using the API. The API should take a JSON body as input.  
-**POST /v1/educational_info**    
-CREATE a record in the preferences table using the API. The API should take a JSON body as input.
-**POST /v1/preferences**   
+**POST /v1/users/:table_name**    
 Responses should be sent with proper status codes.    
 Following standard directory structure practices for the node.js.  
 Using express router for node.js.  
