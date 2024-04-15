@@ -42,4 +42,4 @@ Following standard directory structure practices for the node.js.
 Using express router for node.js.  
 
 ## Uploading a file into PSQL DB  
-The Certificate field of the educational_qualification has to be a file which is to be uploaded in formats like .jpg,.jpeg,.pdf or .png. This file should be stored on the MinIO platform and the path of the file in MinIO has to be passed as an URL to the 'certificate' field of the 'educational_qualification'  
+The Certificate field of the educational_qualification has to be a file which is to be uploaded in formats like .jpg,.jpeg,.pdf or .png. This file should be stored on the MinIO platform and the path of the file in MinIO has to be passed as an URL to the 'certificate' field of the 'educational_qualification'and file size should be <= 5Mb 
