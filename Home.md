@@ -4,8 +4,8 @@
 
 **CREATE DATABASE USERS;**  
 
-**Create a table personal_info, educational_info, preferences in the user database. Here is a sample create table statement**  
-<CREATE TABLE IF NOT EXISTS personal_info (
+**Create a table info in the user database. Here is a sample create table statement**    
+<CREATE TABLE IF NOT EXIST info (
     name varchar(20) NOT NULL,  
     mobile TEXT NOT NULL,  
     address TEXT NOT NULL,     
@@ -14,16 +14,11 @@
     DOB date NOT NULL,  
     gender char(1) CHECK(gender IN ('M','F','T')),  
     pincode char(6) NOT NULL,  
-    description text
-    );>  
-
-<CREATE TABLE IF NOT EXISTS educational_info (  
+    description text,  
     highest_qualification TEXT check(highest_qualification IN ('10','12','UG','PG')) NOT NULL,  
-    certificate URL NOT NULL  
-    );>    
-<CREATE TABLE IF NOT EXISTS preferences (  
+    certificate URL NOT NULL,   
     job_type TEXT check(job_type IN ('intern', 'full_time', 'part_time')),  
-    location TEXT NOT NULL ));>  
+    location TEXT NOT NULL);>   
 
 
 ## API related information
@@ -31,7 +26,7 @@ Creating a project in node.js using "**typescript**" with clear separation of th
 Create the following API
 
 CREATE a record in the personal_info table using the API. The API should take a JSON body as input.
-**POST /v1/users/:table_name**    
+**POST /v1/users/info**    
 Responses should be sent with proper status codes.    
 Following standard directory structure practices for the node.js.  
 Using express router for node.js.  
