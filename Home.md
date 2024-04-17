@@ -14,9 +14,6 @@
 7. id_number                ---               varchar<min:5 max:20> NOT NULL   
 8. gender                    ---              varchar<'MALE'/'FEMALE'/'OTHERS'> NOT NULL  
 9. location                  ---              char<6> NOT NULL  
-10. highest_qualification     ---              varchar<'10','12','UNDERGRADUATE','POSTGRADUATE'> NOT NULL  
-11. certificate              ---               varchar<'https://....'> NOT NULL  
-12. job_type                ---                varchar<'INTERN'/'FULLTIME'/PART_TIME'>NOT NULL  
 
 ## API related information
 Creating a project in node.js using "**typescript**" with clear separation of the code interacting with the database and the code which is exposed as the REST endpoints.
