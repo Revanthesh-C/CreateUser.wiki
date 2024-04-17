@@ -1,4 +1,4 @@
-### **# Creating an API using Node, express, typescript and minio**
+### **# "CREATE USER" API using Node, express, typescript and minio**
 
 ## Database related Information
   
