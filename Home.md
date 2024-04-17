@@ -16,7 +16,7 @@
     pincode char(6) NOT NULL,  
     description text,  
     highest_qualification TEXT check(highest_qualification IN ('10','12','UG','PG')) NOT NULL,  
-    certificate URL NOT NULL,   
+    certificate_url VARCHAR(255) CHECK (certificate_url ~* '^https?://.*$') NOT NULL,   
     job_type TEXT check(job_type IN ('intern', 'full_time', 'part_time')),  
     location TEXT NOT NULL);>   
 
