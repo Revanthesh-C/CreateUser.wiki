@@ -7,7 +7,7 @@
 **Create a table info in the user database. Here is a sample create table statement**    
 <CREATE TABLE IF NOT EXIST info (
     name varchar(20) NOT NULL,  
-    mobile TEXT NOT NULL,  
+    mobile INT NOT NULL,  
     address TEXT NOT NULL,     
     id_type TEXT CHECK(id_type IN ('AADHAAR','PAN','VOTER_ID','DL')) NOT NULL,  
     id_number text PRIMARY KEY,  
