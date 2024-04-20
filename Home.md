@@ -12,8 +12,8 @@
 5. address                   ---              varchar<min:8 max:25> NOT NULL  
 6. id_type                  ---               varchar<'AADHAAR'/'PAN'/'VOTERID'/'DRIVING LICENCE'> NOT NULL   
 7. id_number                ---               varchar<min:5 max:20> NOT NULL   
-8. gender                    ---              varchar<'MALE'/'FEMALE'/'OTHERS'> NOT NULL  
-9. location                  ---              char<6> NOT NULL  
+8. gender                    ---              varchar<'M'/'F'/'O'> NOT NULL  
+9. location                  ---              varchar<min:6 max:20> NOT NULL  
 
 ## API related information
 Creating a project in node.js using "**typescript**" with clear separation of the code interacting with the database and the code which is exposed as the REST endpoints.
