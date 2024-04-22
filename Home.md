@@ -5,7 +5,7 @@
 
 # Create a table user    
   **FIELDS**    ---                           **DATATYPE (conditions)**
-1. unique_id       ---                        int<min:3, max:5> PRIMARY KEY     
+1. unique_id       ---                        uuid PRIMARY KEY     
 2. name               ---                     varchar<min:3 max:20> NOT NULL      
 3. mobile              ---                    varchar<'+91', 'mobile_num'>  NOT NULL   
 4. date_of_birth          ---                 date<'yyyy-mm-dd'>  NOT NULL  
@@ -13,7 +13,7 @@
 6. id_type                  ---               varchar<'AADHAAR'/'PAN'/'VOTERID'/'DRIVING LICENCE'> NOT NULL   
 7. id_number                ---               varchar<min:5 max:20> NOT NULL   
 8. gender                    ---              varchar<'M'/'F'/'O'> NOT NULL  
-9. location                  ---              varchar<min:6 max:20> NOT NULL  
+9. location                  ---              varchar<min:6> NOT NULL  
 
 ## API related information
 Creating a project in node.js using "**typescript**" with clear separation of the code interacting with the database and the code which is exposed as the REST endpoints.
